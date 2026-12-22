@@ -4,14 +4,16 @@ Everything happens in the console at [console.quickpod.io](https://console.quick
 
 ## 1. Create an account
 
-[Sign up](https://console.quickpod.io/sign-up) with e-mail, Google or GitHub, and verify your e-mail address. Turn on two-factor authentication under **Settings → Security**.
+[Sign up](https://console.quickpod.io/sign-up) with e-mail, Google, GitHub or Microsoft (personal accounts), and verify your e-mail address. Turn on two-factor authentication under **Settings → Security**.
 
 ## 2. Add credit
 
 QuickPod is prepaid. Go to **Settings → Billing**:
 
-* **Card** via Stripe, or **crypto** via Stripe (a 1.5% fee is added at checkout).
-* **Trial:** new accounts can link a card (nothing is charged) and get **$1 of free credit**, once per card.
+* **Card** via Stripe, **crypto** via Stripe (a 1.5% fee is added at checkout), or **PayPal** (PayPal's fee is deducted from the credit).
+* **Top-up bonus:** one top-up of $50 or more gets 2% to 7% extra credit. See [Trust Levels, Pod Quota & Rewards](console/rewards-and-trust-levels.md).
+* **Trial:** new accounts can link a card (nothing is charged) and get **$1 of free credit**, once per card. Prepaid cards don't qualify, and the trial isn't offered in every country.
+* **New accounts** can run up to 3 pods at a total of $1 per hour. The quota rises with your trust level from the first payment on.
 * **Auto Recharge** is a separate On/Off switch. Linking a card never turns it on.
 
 You can also top up from inside the Create Pod dialog without losing your settings. Creating a pod requires enough credit for at least its first 30 minutes.

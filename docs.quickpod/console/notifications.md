@@ -8,7 +8,7 @@ An account-level feed of events: pod state changes, billing, storage, clusters, 
 
 * read recent notifications and see the unread count
 * mark one or all as read
-* mute or unmute a category: Billing, Hosting telemetry, Pods, Storage, Clusters, System (plus Cloud Sync and Admin, which are rarely used)
+* mute or unmute a category: Billing, Pods, Storage, Clusters, System, **From QuickPod** (messages sent to you by the QuickPod team) and, for host accounts, Hosting telemetry
 
 Important e-mails (e.g. a host machine going offline, security notices) are still sent by e-mail too. Keep your e-mail address current.
 

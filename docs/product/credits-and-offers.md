@@ -6,14 +6,14 @@ QuickPod is prepaid. Credit is added under Settings, Billing, or inside the Crea
 
 - Card payment with Stripe.
 - Crypto payment with Stripe. A 1.5% fee is added at checkout.
-- PayPal. PayPal's fee is deducted from the credit, so the credit added is the amount paid minus PayPal's fee.
+- PayPal. PayPal's fee is deducted from the credit, so the credit added is the amount paid minus PayPal's fee. New PayPal payers start with a lower limit per top-up.
 - Auto Recharge: a separate On/Off switch, off by default. It tops up with a set amount (at least $10) when the credit falls below a set value. Linking a card does not switch it on.
 
 Credits are non-refundable.
 
 ## $1 trial credit
 
-Link a card with Stripe to get $1 of free credit for a first pod. Nothing is charged, the card is held by Stripe, and the trial credit is given once per card. The console offers it right after sign-up and when a pod is created without credit. Some new accounts also get an e-mail with a personal claim link that needs no card. The trial credit is not offered in every country; the console says so when it is not offered for an account.
+Link a card with Stripe to get $1 of free credit for a first pod. Nothing is charged, the card is held by Stripe, and the trial credit is given once per card. Prepaid cards do not qualify, and the e-mail address must be verified first. The console offers it right after sign-up and when a pod is created without credit. Some new accounts also get an e-mail with a personal claim link that needs no card. The trial credit is not offered in every country; the console says so when it is not offered for an account.
 
 ## First top-up offer
 

@@ -2,7 +2,7 @@
 
 ### Payouts <a href="#payouts" id="payouts"></a>
 
-Payouts are made **every Monday** through the method connected on the Earnings page: Stripe, PayPal or Wise (if Stripe is linked, PayPal isn't used). Earnings are paid out once they are above $20. Invoices for each payout are available on the Earnings page.
+Payouts are made **every Monday** through the method connected on the Earnings page: Stripe, PayPal or Wise (the one you made active). Earnings are paid out once they are above $20. Invoices for each payout are available on the Earnings page.
 
 The platform fee is deducted at payout. New hosts start at 25%, and the fee falls in steps to as low as 17% with the units you keep active (Host Participation Program). Hosts who had an active machine when the program started keep the fee they had as long as they keep at least one machine active. See [Platform Fee & Host Participation Program](platform-fee.md).
 

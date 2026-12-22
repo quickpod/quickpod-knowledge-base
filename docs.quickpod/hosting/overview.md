@@ -2,6 +2,8 @@
 
 Earn by renting out your GPU or CPU machines to QuickPod users. Start at [Become a Host](https://console.quickpod.io/become-host).
 
+**Already have a regular account?** Signed in, the Become a Host page lets you switch it to a host account after you accept the Hosting Agreement. Your e-mail address must be verified. The switch is **permanent**: a host account can't be switched back. A host account is also a full user account: your credit, pods and templates stay, and you can keep renting.
+
 ## How it works
 
 1. **Install** the host software on Ubuntu 24.04/26.04 or Windows 11, or install the QuickOS Appliance. See [Machine Setup](machine-setup.md).
@@ -38,4 +40,4 @@ See the [Hosting Agreement](hosting-agreement.md).
 
 ## Help
 
-The host channels on [Discord](https://discord.gg/quickpod) unlock after you link your Discord account in the console (Settings → Account). You can also e-mail help@quickpod.io.
+Open a ticket on the console's [Support](https://console.quickpod.io/support) page. The host channels on [Discord](https://discord.gg/quickpod) unlock after you link your Discord account in the console (Settings → Account). You can also e-mail help@quickpod.io.

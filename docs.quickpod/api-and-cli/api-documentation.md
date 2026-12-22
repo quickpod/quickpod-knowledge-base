@@ -55,6 +55,8 @@ The "Legacy API & SSH Keys" card under Settings → Keys still shows the older s
 
 See the Swagger pages for parameters and responses.
 
+**Stop limit:** the create routes take `stop_after_minutes` (10 minutes to 30 days) or `max_spend_usd`, and `/update/pod_stop_limit` (`pods:write`) sets, changes or clears the limit of a running pod. The pod is stopped by itself when the limit is reached (checked every five minutes). The limit covers the running price of one run, not storage or bandwidth, and can't be combined with `reserve_days`.
+
 ## Create a pod from an image (no template)
 
 Scripts, tools and AI agents can start a pod in one call, the way other GPU clouds' create calls work: send the image, the ports and the environment in the request. No template has to exist first.
@@ -77,7 +79,7 @@ The key needs the `pods:write` scope. `offers_id` is the `id` of an offer from `
 | Field | Meaning |
 | --- | --- |
 | `image` | A public container image, written as for `docker pull` (`owner/image:tag`, `ghcr.io/owner/image:tag`, or with an `@sha256:` digest). The pod runs it with the image's own entrypoint. Send `image` **or** `template_uuid`, not both. |
-| `ports` | A list of container ports to publish: `8675`, `"8675/http"`, `"8675/tcp"`, `"8675/udp"` or `"8080:8080"`. Each gets a public port from the pod's port range; inside the pod, `QUICKPOD_PORT_<port>` holds that public port. Ports are private by default, see **Port access** below. |
+| `ports` | A list of container ports to publish: `8675`, `"8675/http"`, `"8675/tcp"`, `"8675/udp"` or `"8080:8080"`. (UDP ports aren't reachable from outside yet.) Each gets a public port from the pod's port range; inside the pod, `QUICKPOD_PORT_<port>` holds that public port. Ports are private by default, see **Port access** below. |
 | `env` | Environment variables as a JSON object of name: value. Values may be text, numbers or booleans and arrive in the pod exactly as sent, including spaces, quotes, `$`, backslashes and URLs. A value cannot contain a line break. Values are not written to request logs. |
 
 The response contains `pod_uuid`, `public_ipaddress`, the pod's port range (`open_port_start`, `open_port_end`) and `template_uuid`.

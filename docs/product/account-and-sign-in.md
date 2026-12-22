@@ -3,7 +3,7 @@
 ## Signing in
 
 - E-mail and password, or "Continue with" Google, GitHub or Microsoft. A provider can be linked to an existing account that uses the same e-mail address.
-- Passkeys: a passkey can be used to sign in and as the second step. Passkeys are managed in Settings.
+- Passkeys: a passkey (a hardware key, a phone or a laptop) can be used to sign in without the password, or as the step after the password. Up to 10 passkeys are managed under Settings, Security. Microsoft sign-in works with personal Microsoft accounts.
 - Two-factor authentication: an e-mail code or an authenticator app. A verified e-mail address is needed first.
 - Some forms (login, password reset, checkout, contact) show a short human check.
 
@@ -17,7 +17,7 @@ Secure API keys are created under Settings, Keys, with scopes and an optional ex
 
 ## Support
 
-- The Support page in the console opens a private ticket without Discord.
+- The Support page in the console (https://console.quickpod.io/support) opens a ticket with the QuickPod team and shows the conversation. Replies also arrive by e-mail. No Discord account is needed.
 - Discord: https://discord.gg/quickpod. Link your Discord account under Settings, Account to get the Renter or GPU Host role.
 - E-mail: help@quickpod.io.
 

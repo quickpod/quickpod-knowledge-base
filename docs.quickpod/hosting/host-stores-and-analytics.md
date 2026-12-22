@@ -2,7 +2,7 @@
 
 ## Host stores
 
-Every host can have a public storefront that lists their live GPU and CPU offers.
+Every host with hosting earnings can have a public storefront that lists their live GPU and CPU offers.
 
 * **Directory:** [console.quickpod.io/host-stores](https://console.quickpod.io/host-stores)
 * **A host's store:** `https://console.quickpod.io/store/<host id>`

@@ -22,7 +22,9 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 **Why am I billed for a stopped pod?** Its disk still exists on the host.
 
-**My pod stopped by itself.** Either your balance hit zero, or it's an interruptible pod paused by an on-demand rental (not billed while paused, resumes by itself).
+**My pod stopped by itself.** One of: your balance hit zero; the pod reached its **stop limit** (shown on the pod card as "Stops by itself"); or it's an interruptible pod that was paused because the hardware was rented on demand or its host is using the machine (not billed while paused, resumes by itself).
+
+**"Your account has reached its pod quota."** Your trust level sets how many pods you can run at the same time and up to which total price per hour. Stop or destroy a running pod, or see [Trust Levels, Pod Quota & Rewards](rewards-and-trust-levels.md).
 
 ## Connecting
 
@@ -30,7 +32,7 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 **How do I share a web app?** Tick **Public** on that port, only if the app has its own login.
 
-**SSH says `Connection closed by remote host`.** Your address isn't allowed (`kex_exchange_identification: Connection closed by remote host`). Press **Allow my address** in Connect; your address may have changed. If it still fails, your browser may use IPv6 while `ssh` uses IPv4, or a VPN gives `ssh` a different address: allow the address `ssh` uses, or use the web terminal, which works from any address. Scripts can allow the current address first with an API key (`pods:write` scope). → [Address not allowed](../guides/setup-ssh-server-on-pod.md#address-not-allowed)
+**SSH says `Connection closed by remote host`.** Your address isn't allowed (`kex_exchange_identification: Connection closed by remote host`). Press **Allow my address** in Connect; your address may have changed. When you reach the console over IPv6, the dialog also allows your IPv4 address, which is the one `ssh` needs. If it still fails, a VPN or a second connection gives `ssh` a different address: allow the address `ssh` uses, or use the web terminal, which works from any address. Scripts can allow the current address first with an API key (`pods:write` scope). → [Address not allowed](../guides/setup-ssh-server-on-pod.md#address-not-allowed)
 
 **SSH says permission denied.** Use the pod's private key (`chmod 600`) and the user shown in the dialog. Passwords aren't accepted.
 
@@ -54,7 +56,7 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 ## Account and billing
 
-**How do I pay?** Card or crypto via Stripe under Settings → Billing. → [Billing](billing.md)
+**How do I pay?** Card or crypto via Stripe, or PayPal, under Settings → Billing. One top-up of $50 or more gets a bonus. → [Billing](billing.md)
 
 **Am I billed for full hours?** No. Prices are per hour, but you pay for the exact time, with no minimum. → [Billing](billing.md)
 
@@ -62,4 +64,6 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 **API access for scripts?** Create a scoped key under Settings → Keys, and revoke it when it's no longer needed. → [API Documentation](../api-and-cli/api-documentation.md)
 
-**How do I protect my account?** Turn on 2FA (Settings → Security), use secrets for credentials, keep ports private, and never share keys. The QuickPod team never asks for passwords, codes or keys.
+**How do I get help?** Open a ticket on the [Support](https://console.quickpod.io/support) page; replies also arrive by e-mail.
+
+**How do I protect my account?** Turn on 2FA or add a passkey (Settings → Security), use secrets for credentials, keep ports private, and never share keys. The QuickPod team never asks for passwords, codes or keys.

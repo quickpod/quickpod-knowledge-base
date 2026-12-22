@@ -26,7 +26,9 @@ Route: `/pods` (login required). Past pods: **Pod History** (`/pods-history`, wi
 
 * **Stop isn't free.** A stopped pod keeps its disk on the host and is billed for it. Destroy pods you don't need, and keep lasting data on a [network volume](storage-and-cloud-sync.md).
 * **Zero balance:** running pods are stopped. Stopped pods and paused interruptible pods are **destroyed, with their disks, as soon as your credit reaches $0**; there is no further notice. See [Billing](billing.md).
-* **Interruptible pods** show as paused while an on-demand renter uses the hardware, and resume by themselves. You aren't billed while paused.
+* **Interruptible pods** show as paused while an on-demand renter uses the hardware, or while the host of an Interruptible-mode Windows PC uses it, and resume by themselves. You aren't billed while paused.
+* **Stop limit:** a pod created through the API or CLI can carry a stop limit (a run time or a spend cap). Its card shows **Stops by itself** with the time. The limit covers one run: stopping the pod clears it.
+* **Pod quota:** starting or creating a pod is refused when your account would go over its quota of running pods or total price per hour. See [Trust Levels, Pod Quota & Rewards](rewards-and-trust-levels.md).
 * **"Offer is busy" right after a stop:** wait a minute and start again.
 
 ## Environment inside the pod

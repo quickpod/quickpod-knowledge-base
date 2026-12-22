@@ -13,7 +13,7 @@ The Earnings page shows daily rollups split into pod, storage and bandwidth earn
 
 ## Payout methods
 
-Connect **Stripe**, **PayPal** or **Wise** on the Earnings page. If Stripe is linked, PayPal isn't used.
+Connect **Stripe**, **PayPal** or **Wise** on the Earnings page, once you have earnings from hosting. Payouts go only to your **active** method; the others stay inactive until you make one active. For your security, the details of each payout method can be changed once every 24 hours.
 
 ## Payouts
 

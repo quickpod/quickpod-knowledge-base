@@ -1,6 +1,6 @@
 # Machine Setup
 
-Add a machine from the console: **Hosting → Add machine**. The dialog shows the exact commands with your host key filled in. **Keep that key private**: anyone holding it can add machines to your account.
+Add a machine from the console: **Hosting → Add machine**. Your e-mail address must be verified first. The dialog shows the exact commands with your host key filled in. **Keep that key private**: anyone holding it can add machines to your account.
 
 You can host on three platforms:
 
@@ -67,6 +67,7 @@ Options: `-ApiKey <key>`, `-Ubuntu 24.04|26.04` (default 24.04), `-Rent auto|alw
 * The programs are signed by **Dosvak LLC** (verified publisher).
 * The agent runs as the `QuickPodAgent` service with a tray icon: **blue** = rentable, **grey** = not rentable, **amber** = needs attention.
 * Turn off sleep, so the machine stays reachable.
+* After the install you choose the **machine mode** (Interruptible or Dedicated). See [Machine Settings & Pricing](machine-settings.md#windows-machine-mode).
 * Tools: `quickpod-win-agent doctor` (add `--bundle` to collect diagnostics for support) and `quickpod-win-uninstall`.
 
 ## QuickOS Appliance

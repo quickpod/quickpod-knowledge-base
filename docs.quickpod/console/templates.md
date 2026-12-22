@@ -12,6 +12,8 @@ A template is a reusable recipe for a pod: image, launch mode, Docker options (p
 
 GPU templates are used from GPU Search, CPU templates from CPU Search.
 
+**Sorting:** Most used (30 days, the default), Trending (7 days), Most users (30 days), Newest, Name A–Z, Smallest disk, QuickPod first. Each card shows how often the template was launched in the last 30 days.
+
 ## Actions
 
 | Action | Use it when |

@@ -54,10 +54,16 @@ kex_exchange_identification: Connection closed by remote host
 
 (`sftp` and other clients show a similar "connection closed" error.) Common causes:
 
-* **IPv6 vs IPv4.** The console allows the address your browser uses. Your browser may reach QuickPod over IPv6 while `ssh` connects over IPv4 (or the other way round), so the allowed address isn't the one `ssh` uses. Allow the address `ssh` uses: type it into **Allow address**, or allow it from the command line as shown below.
+* **IPv6 vs IPv4.** SSH connects over IPv4. When your browser reaches QuickPod over IPv6, the Connect dialog also allows your IPv4 address. If that didn't work, type the address `ssh` uses into **Allow address**, or allow it from the command line as shown below.
 * **VPN or a different network.** A VPN, proxy or a second connection (for example a phone hotspot) gives `ssh` a different address than your browser.
 
 The **web terminal** works from any address and needs no allowlist entry.
+
+Good to know:
+
+* An allowed address reaches every TCP port of that pod.
+* The Connect dialog has an **SSH public** switch: SSH is then open to every address, and login still needs your SSH key.
+* UDP ports aren't reachable from outside yet: the QuickPod relay carries TCP only for now.
 
 From a script, allow the current address before connecting with a secure API key that has the `pods:write` scope:
 

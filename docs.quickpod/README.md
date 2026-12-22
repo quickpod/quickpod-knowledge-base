@@ -21,13 +21,14 @@ Public console pages (no login needed):
 
 * **Rent GPU and CPU pods** on demand, as cheaper **interruptible** pods, or **reserved** for 7 or 30 days at a discount
 * **Launch from templates** (public, community or your own), with ports private by default
-* **Keep data** on encrypted **network volumes** that outlive any one pod
+* **Keep data** on encrypted **network volumes** that outlive any one pod (free up to 100 GB with your trust level)
 * **Run clusters** of replicas behind a stable service URL
 * **Automate** with scoped API keys, the API and the CLI
 * **Host machines** on Ubuntu 24.04/26.04, Windows 11 or the QuickOS Appliance (**Secure Host** badge), with relay-only access and no open ports
 
 ## Support
 
+* **Support** page in the console ([console.quickpod.io/support](https://console.quickpod.io/support)): open a ticket and follow it there, no Discord account needed
 * Discord: [discord.gg/quickpod](https://discord.gg/quickpod) (guides, community help and private tickets)
 * E-mail: help@quickpod.io
 

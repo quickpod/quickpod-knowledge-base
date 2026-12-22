@@ -7,14 +7,14 @@ Two ways to pay less than the on-demand price. Both depend on the host offering 
 When a host offers spot pricing, the Create Pod dialog lets you choose:
 
 * **On demand:** runs until you stop it.
-* **Interruptible:** typically **half the on-demand price**. It can be paused when someone rents the hardware on demand, and **you pay only while it runs**.
+* **Interruptible:** typically **half the on-demand price**. It can be paused when someone rents the hardware on demand, or when the host of an Interruptible-mode Windows PC uses the machine, and **you pay only while it runs**.
 
 When paused, your pod's disk is kept and the pod starts again by itself when the hardware is free.
 
 **Good for:** training with regular checkpoints, batch jobs, rendering, anything that can resume.
 **Not for:** live demos, APIs or notebooks that must stay up.
 
-Interruptible pods can't use network volumes or reservations, and aren't available for VMs.
+Interruptible pods can't use network volumes or reservations, and aren't available for VMs. Machines marked **Interruptible only** offer no on-demand choice.
 
 ## Reservations (7 or 30 days)
 

@@ -22,7 +22,7 @@ cd quickpod-cli
 go build -o quickpod-cli
 ```
 
-The examples below use `quickpod-cli`. If you prefer a shorter name, create an alias: `alias quickpod=quickpod-cli`.
+The examples below use `quickpod-cli`. The installer also links the shorter name `quickpod` next to it.
 
 ## Authentication
 
@@ -156,6 +156,18 @@ Network volumes are encrypted (CLI v0.4.0 and later can create and attach them):
 `machines` (list, contracts, listing updates), `store` (host storefront), `catalog`, `account`, `security` (2FA status, TOTP or e-mail 2FA), `version --verbose`, `completion` (shell completion), and `serverless` (API-only endpoints, see [Serverless](../console/serverless.md)).
 
 Run `quickpod-cli <command> --help` for every flag.
+
+## Newer commands (CLI v0.5 and later)
+
+Run `quickpod-cli version` to see your version and `quickpod-cli <command> --help` for every flag.
+
+* `up`: find an offer and create a pod in one step (`--gpu`, `--max-hourly`, `--min-vram`, `--gpus`, `--offer`, `--image` or `--template`, `--disk`, `--ttl` (default `1h`), `--max-spend`, `--no-limit`, `--dry-run`, `--no-wait`).
+* `pods create … --ttl <time> --max-spend <usd> --wait`: create with a stop limit and wait until it runs.
+* `pods limit --pod <id> --ttl <time> | --max-spend <usd> | --clear`: set, change or clear a pod's stop limit.
+* `pods wait --pod <id> --for running|exited|gone --timeout <time>`.
+* `pods logs --pod <id> [--wait 20s] [--raw]`, `pods reset`.
+* `profiles list|use|remove`, with `--profile` or `QUICKPOD_PROFILE` to keep several accounts apart.
+* `auth set-api-key`.
 
 ## Not in the CLI yet
 

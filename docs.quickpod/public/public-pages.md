@@ -24,4 +24,4 @@ These console pages open without logging in and can be linked freely.
 
 ## Account
 
-* [Log In](https://console.quickpod.io/log-in), [Sign Up](https://console.quickpod.io/sign-up) (e-mail, Google or GitHub), [Reset password](https://console.quickpod.io/reset-password)
+* [Log In](https://console.quickpod.io/log-in), [Sign Up](https://console.quickpod.io/sign-up) (e-mail, Google, GitHub or Microsoft), [Reset password](https://console.quickpod.io/reset-password)

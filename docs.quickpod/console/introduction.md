@@ -16,8 +16,9 @@ The QuickPod console at [console.quickpod.io](https://console.quickpod.io) is wh
 | Storage | encrypted network volumes | [Storage](storage-and-cloud-sync.md) |
 | Clusters | replicas behind a stable service URL | [Clusters](clusters.md) |
 | Secrets & Vars | credentials and default variables for pods | [Secrets](secrets.md) |
-| Settings | account, 2FA, billing, usage, invoices, API keys | [Settings](settings.md), [Billing](billing.md) |
+| Settings | account, 2FA and passkeys, billing, usage, trust level, invoices, API keys | [Settings](settings.md), [Billing](billing.md), [Trust Levels, Pod Quota & Rewards](rewards-and-trust-levels.md) |
 | Notifications | account events | [Notifications](notifications.md) |
+| Support | open a ticket and follow the conversation with the QuickPod team | [Settings](settings.md#support) |
 | Hosting | machines, pricing, earnings, contracts, store | [Hosting Overview](../hosting/overview.md) |
 
 For "which operation should I use?", see the [Console Operations FAQ](operations-faq.md).

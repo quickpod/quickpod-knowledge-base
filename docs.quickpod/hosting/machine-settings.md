@@ -13,8 +13,10 @@ The listing is an **On/Off** switch (with a confirmation). To list a machine, pr
 | GPU **Cost per hour** | price per GPU per hour |
 | **CPU Cost** | price per hour (CPU machines) |
 | **Storage Cost** | price per TB per hour for pod disk |
-| **Min GPUs** | smallest number of GPUs a renter must take (1 up to the GPU count) |
+| **Min GPUs** | smallest number of GPUs a renter must take (1 up to the GPU count; multi-GPU Windows machines are always rented with all GPUs) |
 | **Max Duration** | longest rental, in days |
+
+Under every price you set, the console shows your deal, e.g. "Renters pay $0.40/h. You receive $0.30/h (platform fee 25%)".
 
 **Price floors:** every GPU model, and CPU and storage, has a minimum price. A price below the floor is raised to it and the console tells you so.
 
@@ -63,8 +65,30 @@ Let renters reserve the machine for **7 or 30 days** at your discount: defaults 
 GPU machines with plenty of spare CPU threads and memory can also rent the spare part as **CPU pods**, at a **CPU cost** per vCPU per hour (never below the CPU floor).
 
 * **Eligibility** (the console shows the panel only when the machine qualifies): the system keeps 2 threads and 4 GB, each GPU keeps 4 threads and the larger of 16 GB or 1.5× its VRAM, and at least **8 spare CPU units** (1 thread with 2–8 GB each) must remain.
-* You can switch only while **no pod (running or stopped)** is on the machine.
+* You can switch it on only while **no pod is running** on the machine (stopped pods don't count), and off only while no pod is running and no renter has a stopped CPU pod on it. Moving the port block usually takes a few minutes; the CPU offers follow within the hour.
 * Linux hosts.
+
+## Per-GPU "Available for rent"
+
+Each GPU has its own switch, so you can keep one GPU for yourself. A GPU in use by a pod can't be switched. A GPU that a container of another provider holds is taken off the market by itself and comes back when that container stops.
+
+## Windows machine mode
+
+A Windows host chooses a mode for the PC, and can change it later in the machine's settings or from the QuickPod tray icon (QuickPod for Windows 1.3.14 or newer):
+
+* **Interruptible:** renters run interruptible pods while you're away. When you use the PC (mouse, keyboard or a game), the pod pauses at once and resumes after the PC has been idle for 10 minutes (1–120 minutes, your choice). Pays less. No reservations in this mode.
+* **Dedicated (On demand):** renters can rent the machine on demand for as long as they choose, and you can't stop those pods. It also takes interruptible pods. Pays more.
+
+Pause buttons: **Pause until idle**, **Pause 1 h**, **Pause 4 h**, **Pause until I resume**. Automatic pauses: when you use the keyboard or mouse, when you start a game or another heavy app, when another program uses the GPU, and on a weekly schedule in the PC's local time. Only interruptible pods are paused: **rentals are never paused**. A paused machine takes no new pods.
+
+## Privileged access
+
+Privileged pods are no longer offered on any machine, and the setting can't be switched on.
+
+## Machine reports and offline machines
+
+* Reports from renters appear in a **Machine Reports** banner on the machine. You can mark them as read or clear them. Reports the QuickPod team resolved are hidden.
+* **Forget** on an offline machine hides it from the Hosting page at once instead of 24 hours after it was last seen. Nothing is deleted, and it appears again when it comes back online.
 
 ## Bandwidth
 

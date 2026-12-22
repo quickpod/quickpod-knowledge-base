@@ -8,7 +8,7 @@ QuickPod has two kinds of storage:
 | --- | --- | --- |
 | Where | on the host machine | on QuickPod's storage service |
 | Lifetime | until the pod is destroyed | until you delete it |
-| Price | the host's storage price, also while the pod is stopped | $0.05 per GB per month |
+| Price | the host's storage price, also while the pod is stopped | $0.05 per GB per month, free up to 10–100 GB from trust level Active |
 | Encryption | QuickOS Appliance machines: encrypted to the machine | always, with your passphrase |
 
 > Cloud Sync (S3, Backblaze B2, Dropbox, Google Drive) has been retired. Use your own tools (`rclone`, `aws s3`, `rsync`) inside the pod to move data.
@@ -41,6 +41,8 @@ Attach a volume when you **create** (or reset) a pod: choose it under **Network 
 ### Billing
 
 Volumes cost **$0.05 per GB per month**, charged daily from your credit, **also while not attached**.
+
+**Free storage:** from trust level **Active**, your volumes are free up to 10 GB (Active), 25 GB (Established), 50 GB (Trusted) or 100 GB (Partner). The free storage is taken off your oldest volumes first, and only storage beyond it is billed. The Storage page shows how much is still free. See [Trust Levels, Pod Quota & Rewards](rewards-and-trust-levels.md).
 
 ### Delete
 
