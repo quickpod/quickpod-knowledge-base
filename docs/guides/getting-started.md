@@ -1,13 +1,12 @@
-# Getting Started
+# Getting Started as a Renter
 
-## Suggested Starter Topics
+1. Sign up at https://console.quickpod.io with an e-mail address, or with Google, GitHub or Microsoft, and verify the e-mail address.
+2. Add credit under Settings, Billing (card, crypto or PayPal), or link a card for the $1 trial credit.
+3. Open GPU Search or CPU Search. Filter by GPU type, region, price, VRAM and reliability. "Secure Host Only" shows machines running the attested QuickOS Appliance.
+4. Pick a template (public, community or your own), then press Create on an offer. Choose the disk size, pay as you go or a 7 or 30 day reservation, and on demand or interruptible when the host offers it.
+5. Open Pods to watch the pod start. Use Connect for web ports, Jupyter, the web terminal and SSH.
+6. Stop the pod to pause compute charges (the disk is still billed), or Destroy it when done.
 
-- Account setup and login
-- Creating the first pod
-- Creating a cluster from a template
-- Exposing a service
-- Using serverless endpoints
-- Managing credits and billing
-- Troubleshooting common deployment failures
+A new pod needs enough credit for at least its first 30 minutes. New accounts can run up to 3 pods at a total of $1 per hour; the quota rises with the trust level after the first payment.
 
-Expand each topic into a dedicated guide as product behavior is verified.
+Keep data that must outlive a pod on an encrypted network volume (Storage page).

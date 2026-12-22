@@ -10,10 +10,11 @@ This repository stores the public knowledge base used by QuickPod Assistant.
 
 ## Repository Layout
 
-- `docs/product/`: product overviews, feature specs, pricing behavior, limits.
+- `docs/product/`: product overviews, recent changes, rewards, credit and offers.
 - `docs/guides/`: step-by-step user workflows.
 - `docs/faq/`: common user questions and short answers.
-- `docs/policies/`: safety, privacy, billing, and support policy docs.
+- `docs/policies/`: what may and may not be stored here.
+- `docs.quickpod/`: snapshot of the published docs (docs.quickpod.io), written by `sync-docs.sh`. Do not edit it by hand.
 - `qa/`: curated JSONL training pairs for optional LoRA/SFT.
 
 ## Assistant Integration
@@ -29,7 +30,13 @@ KB_BOOTSTRAP_ON_START=true
 KB_BOOTSTRAP_REQUIRED=true
 ```
 
-The assistant container will sync this repository into `/workspace/knowledge-base` on startup and index it for retrieval.
+The assistant container will sync this repository into `/workspace/knowledge-base` on startup and index it for retrieval. `POST /kb/reload` on the assistant pulls it again without a restart.
+
+## Keeping it current
+
+1. After a docs change is published, run `./sync-docs.sh <path to the docs checkout>` and commit the result.
+2. Add or correct pages under `docs/` for anything the docs do not cover, and add a line to `docs/product/whats-new.md`.
+3. Push to `main`, then reload the assistant's knowledge base.
 
 ## Publish To GitHub
 
