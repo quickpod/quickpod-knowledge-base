@@ -11,6 +11,7 @@ Details are in the docs snapshot: `docs.quickpod/console/search-and-launch.md`, 
 - Template matching: offers below the selected template's minimums are dimmed; "Only offers that fit" hides them.
 - File Transfers (Resources > File Transfers, or "Copy files" on a pod): copy a folder between a running pod and S3-compatible cloud storage, or from one pod to another. Nothing is installed in the pod.
 - Events & Webhooks (Account > Events & Webhooks): a history of pod and machine events, and signed webhooks to your own HTTPS endpoint.
+- Events for hosts (since 26 December 2026): a host account gets events when a rental on its machine is created, starts running, stops or ends (`contract.*`, with the contract number, the GPUs, threads, memory and disk allocated and the prices), about its machines (not heard from for 5 minutes, offline, listed or unlisted, verified, disk space, network, pod guard, maintenance) and about its account (platform fee, payout method, daily earnings). They can be sent to a webhook. Host events never say who rents or what runs. Details: `docs.quickpod/console/events-and-webhooks.md`.
 - Low-balance e-mail, on by default; change it under Settings > Balance alerts.
 - Settings has one section per topic, each at `/settings?tab=<id>`. "Auto Recharge" is now "Auto top-up"; "GPU Catalog" is now "GPU Types".
 - Pods page: spend per hour at the top, all actions on one line, Save as template.
