@@ -7,11 +7,11 @@ TERM & TERMINATION
 
 USE OF HARDWARE
 
-&#x20;The Hardware shall be located at the Provider and shall be used by quickpod for the purpose of renting out to quickpod users. Any use of the Hardware must be: (a) consistent with the use and function of the Hardware according to the manufacture’s design and instructions and consistent with the quickpod’s standards; (b) consistent with the terms of this Agreement; and (c) in accordance with all applicable government laws, rules and regulations.&#x20;
+&#x20;The Hardware shall be located at the Provider and shall be used by quickpod for the purpose of renting out to quickpod users, including customers of resellers approved by quickpod (see RENTERS, RESELLERS AND ACCEPTABLE USE). Any use of the Hardware must be: (a) consistent with the use and function of the Hardware according to the manufacture’s design and instructions and consistent with the quickpod’s standards; (b) consistent with the terms of this Agreement; and (c) in accordance with all applicable government laws, rules and regulations.&#x20;
 
 HARDWARE AS A SERVICE PAYMENTS&#x20;
 
-Hardware will be rented out to quickpod customers for AI, ML and mining purposes, hosts will be paid out the accrued payments minus the platform fee. Payments shall be made by paypal, stripe or wise, in case a valid payment method is not put on file payments will be held back until such information is provided. There is no fixed payout schedule when substantial payouts have accumulated we run the payout batches.&#x20;
+Hardware will be rented out to quickpod customers for AI, ML and other lawful computing purposes permitted by the Acceptable Use Policy, hosts will be paid out the accrued payments minus the platform fee. Payments shall be made by paypal, stripe or wise, in case a valid payment method is not put on file payments will be held back until such information is provided. There is no fixed payout schedule when substantial payouts have accumulated we run the payout batches.&#x20;
 
 PLATFORM FEE AND HOST PARTICIPATION PROGRAM
 
@@ -47,3 +47,14 @@ SECURITY AND RISK
 6. Security incidents. If QuickPod becomes aware of unauthorised access to personal information it holds about Host, it will notify Host as required by applicable law, using the email address on Host's account. Host is responsible for keeping that address current.
 7. Reporting. Host must report suspected compromise of a machine or of its account to help@quickpod.io without delay.
 8. Terms of Service. The QuickPod Terms of Service, including their disclaimer and limitation of liability, also apply to Host. Nothing in this section limits liability that cannot be limited by law.
+
+RENTERS, RESELLERS AND ACCEPTABLE USE
+
+1. Who rents. The Hardware is rented through the platform by QuickPod users. QuickPod may also approve resellers: businesses that rent capacity through their own QuickPod account and offer it to their own customers, under their own name and at their own price. A rental by a reseller or its customer is a rental by a QuickPod user for all purposes of this Agreement. Host has no contract with a reseller or its customers.
+2. Same earnings. Host earns on a rental made through a reseller exactly as on any other rental, at the price Host listed, less the platform fee. The price a reseller charges its own customers does not change Host's earnings and gives Host no claim against the reseller or QuickPod.
+3. Same protection. QuickPod's Acceptable Use Policy (https://docs.quickpod.io/legal/acceptable-use), which forms part of this Agreement, applies to every rental, including rentals through resellers. Resellers are bound to pass it on to their customers and to act on abuse reports.
+4. Host's own obligations. The rules for hosts in the Acceptable Use Policy apply to Host. In particular Host must not access, inspect, copy or tamper with any workload or data on its machines, whoever the renter is, and must not try to identify, contact or solicit a reseller's customers through the Hardware.
+5. Cryptocurrency mining. Mining is not an acceptable use of the platform. Host must not expect or arrange mining rentals, and QuickPod may stop a pod that mines.
+6. Countries not served. The platform is not available in the countries and regions listed in the Acceptable Use Policy. Host must not be located in, or host on behalf of a person located in, such a country or region, and QuickPod may remove machines and close accounts there.
+7. Other platforms. QuickPod and a reseller may agree that neither approaches the other's hosts to move them. Nothing in this Agreement stops Host from listing its own Hardware on other platforms when it is not rented through QuickPod.
+8. Changes. QuickPod may change this section and the Acceptable Use Policy for the future by publishing the change and notifying Hosts by email before it takes effect.

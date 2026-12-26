@@ -13,7 +13,7 @@ Public console pages (no login needed):
 * [GPU Search](https://console.quickpod.io/) and [CPU Search](https://console.quickpod.io/cpu-pod-search)
 * [Templates](https://console.quickpod.io/templates)
 * [Guided Wizard](https://console.quickpod.io/guided-wizard)
-* [GPU Catalog](https://console.quickpod.io/gpu-types)
+* [GPU Types](https://console.quickpod.io/gpu-types)
 * [Host Stores](https://console.quickpod.io/host-stores)
 * [System Status](https://console.quickpod.io/system-status)
 
@@ -22,8 +22,9 @@ Public console pages (no login needed):
 * **Rent GPU and CPU pods** on demand, as cheaper **interruptible** pods, or **reserved** for 7 or 30 days at a discount
 * **Launch from templates** (public, community or your own), with ports private by default
 * **Keep data** on encrypted **network volumes** that outlive any one pod (free up to 100 GB with your trust level)
+* **Copy files** between a pod and your S3-compatible cloud storage, or from pod to pod ([File Transfers](console/file-transfers.md))
 * **Run clusters** of replicas behind a stable service URL
-* **Automate** with scoped API keys, the API and the CLI
+* **Automate** with scoped API keys, the API, the CLI and [webhooks](console/events-and-webhooks.md)
 * **Host machines** on Ubuntu 24.04/26.04, Windows 11 or the QuickOS Appliance (**Secure Host** badge), with relay-only access and no open ports
 
 ## Support

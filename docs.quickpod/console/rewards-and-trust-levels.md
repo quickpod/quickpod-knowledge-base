@@ -1,6 +1,6 @@
 # Trust Levels, Pod Quota & Rewards
 
-Every account has a **trust level**. It rises by itself as you pay for and use QuickPod; there is nothing to apply for. The level is shown as a badge in the top bar and on a card under **Settings → Billing Usage**, with what the next level needs.
+Every account has a **trust level**. It rises by itself as you pay for and use QuickPod; there is nothing to apply for. The level is shown as a badge in the top bar and on a card under **Settings → Limits** (`/settings?tab=limits`), with what the next level needs. A click on the badge opens it.
 
 ## Levels
 
@@ -34,7 +34,7 @@ Add $50 or more in **one** top-up and extra credit is added on top, on the whole
 | $250 or more | 5% |
 | $500 or more | 7% |
 
-It works with every payment method and with Auto Recharge, and is added the moment your payment is credited. Bonus credit can't be paid out, and a refunded top-up takes its bonus back.
+It works with every payment method and with Auto top-up, and is added the moment your payment is credited. Bonus credit can't be paid out, and a refunded top-up takes its bonus back.
 
 ## Free network storage
 
@@ -42,4 +42,4 @@ From level **Active**, your [network volumes](storage-and-cloud-sync.md) are fre
 
 ## Discord badge
 
-On the trust level card you can **claim a badge** for your profile on the [QuickPod Discord](https://discord.gg/quickpod). It is optional, follows your level by itself, and you can take it off at any time. Link your Discord account under **Settings → Account** and join the server first.
+On the trust level card you can **claim a badge** for your profile on the [QuickPod Discord](https://discord.gg/quickpod). It is optional, follows your level by itself, and you can take it off at any time. Link your Discord account under **Settings → Profile** and join the server first.

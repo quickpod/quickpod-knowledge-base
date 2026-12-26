@@ -7,7 +7,7 @@ QuickPod has two HTTP APIs, both at `https://api.quickpod.org`:
 | Read API | none (e.g. `/rentable`, `/rentable_cpu`, `/public_templates`) | public offers, templates, GPU catalog, host stores | [api.quickpod.org/swagger](https://api.quickpod.org/swagger/index.html) |
 | Update API | `/update/...` | creating and managing pods, storage, account, machines, clusters | [api.quickpod.org/update/swagger](https://api.quickpod.org/update/swagger/index.html) |
 
-The public read routes back the console's public pages ([GPU Search](https://console.quickpod.io/), [CPU Search](https://console.quickpod.io/cpu-pod-search), [Templates](https://console.quickpod.io/templates), [GPU Catalog](https://console.quickpod.io/gpu-types), [Host Stores](https://console.quickpod.io/host-stores)) and need no login.
+The public read routes back the console's public pages ([GPU Search](https://console.quickpod.io/), [CPU Search](https://console.quickpod.io/cpu-pod-search), [Templates](https://console.quickpod.io/templates), [GPU Types](https://console.quickpod.io/gpu-types), [Host Stores](https://console.quickpod.io/host-stores)) and need no login.
 
 ## Authentication
 
@@ -18,7 +18,7 @@ There are two ways to authenticate update calls:
 
 ### Secure API keys
 
-Create keys in the console under **Settings → Keys → Secure API Keys** (`/settings?tab=keys`). Each key has a name, a set of scopes and an optional expiry date.
+Create keys in the console under **Settings → API keys → Secure API keys** (`/settings?tab=api-keys`). Each key has a name, a set of scopes and an optional expiry date.
 
 * The secret is shown **once**. Copy it straight into your password manager or secret store.
 * The list shows active, expired and revoked keys and when each was last used.
@@ -42,7 +42,7 @@ Give each key only the scopes it needs.
 
 **Which routes accept API keys:** pods, storage, account, machines, host store and reservations (`/update/api/...` and the pod routes such as `/update/createpod`). Clusters, cluster services, notifications and secrets currently need a session token.
 
-The "Legacy API & SSH Keys" card under Settings → Keys still shows the older single account API key (with reset). Prefer secure API keys for anything new.
+The **Legacy API key** card under Settings → API keys still shows the older single account API key (with reset). Prefer secure API keys for anything new.
 
 ## Main pod operations
 
@@ -109,6 +109,14 @@ A request that cannot be accepted answers HTTP 400 with an `error` text that say
 The same routes exist under `/update/api/...` for API keys (`pods:read` for the status, `pods:write` for the rest). See [Connect to your pod](../guides/setup-ssh-server-on-pod.md).
 
 **Pods with a network volume.** Creating a pod with a volume takes `volume_id`, `volume_key` and `volume_mount_path` in the create body; starting such a pod again takes `POST /update/startpod` (or `startpod_cpu`) with `{pod_uuid, volume_key}`, never the key in a URL. `volume_key` is the volume's key opened with your passphrase; the [CLI](cli.md) does this for you.
+
+## Events and webhooks
+
+Pod, machine and file-transfer events can be sent to your own HTTPS endpoint as signed `POST` requests (header `X-QuickPod-Signature`). Webhooks are managed in the console under **Account → Events & Webhooks**. See [Events & Webhooks](../console/events-and-webhooks.md).
+
+## Audit log
+
+**Audit Logs** in the console lists the changes made with each API key: time, method and path, response, IP address, the key's name and the arguments. See [Settings](../console/settings.md#audit-logs).
 
 ## Rate limits
 

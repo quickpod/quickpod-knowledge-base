@@ -11,7 +11,7 @@ QuickPod has two kinds of storage:
 | Price | the host's storage price, also while the pod is stopped | $0.05 per GB per month, free up to 10–100 GB from trust level Active |
 | Encryption | QuickOS Appliance machines: encrypted to the machine | always, with your passphrase |
 
-> Cloud Sync (S3, Backblaze B2, Dropbox, Google Drive) has been retired. Use your own tools (`rclone`, `aws s3`, `rsync`) inside the pod to move data.
+> To copy a folder between a pod and S3-compatible cloud storage (Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, MinIO ...) or from one pod to another, use [File Transfers](file-transfers.md). The earlier Cloud Sync (with Dropbox and Google Drive) has been retired; for other destinations use your own tools (`rclone`, `rsync`) inside the pod.
 
 ## Network volumes
 
@@ -51,4 +51,4 @@ A volume attached to a pod can't be deleted: stop or destroy that pod first. Aft
 ## Tips
 
 * Checkpoint training to the volume. Then a destroyed or interrupted pod costs minutes, not days.
-* Don't keep a stopped pod around only for its disk. Copy the data to a volume and destroy the pod.
+* Don't keep a stopped pod around only for its disk. Copy the data to a volume or to your cloud storage ([File Transfers](file-transfers.md)) and destroy the pod.

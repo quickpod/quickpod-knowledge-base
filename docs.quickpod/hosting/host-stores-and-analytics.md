@@ -4,11 +4,11 @@
 
 Every host with hosting earnings can have a public storefront that lists their live GPU and CPU offers.
 
-* **Directory:** [console.quickpod.io/host-stores](https://console.quickpod.io/host-stores)
+* **Directory:** [console.quickpod.io/host-stores](https://console.quickpod.io/host-stores). Each store is a tile with its logo and name, its countries, how many of its offers are available, the price range per hour, and its GPU and CPU offers with their models.
 * **A host's store:** `https://console.quickpod.io/store/<host id>`
-* **Your store:** **My Store** (`/my-store`). Edit the banner, avatar and name, and use **Copy store link** to share it.
+* **Your store:** **My Store** (`/my-store`). Point at the banner and press **Change Banner** to upload a banner, click the round logo to upload a logo (PNG, JPG, GIF, WebP or AVIF, up to 5 MB each), edit the name, and use **Copy store link** to share it.
 
-Renters can create pods straight from a store, which makes a store link useful for your own community or customers.
+A store lists its offers the same way as the search: compact bands that open on a click, with **Expand all**. Renters can create pods straight from a store, which makes a store link useful for your own community or customers.
 
 ## Occupancy
 

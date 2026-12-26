@@ -4,9 +4,13 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 ## Search and launch
 
-**GPU or CPU search?** GPU Search when you need CUDA or VRAM, CPU Search for CPU-only work. → [Search & Launch](search-and-launch.md)
+**GPU or CPU search?** GPU Search when you need CUDA or VRAM, CPU Search for CPU-only work. Each list keeps its own filters and its own selected template. → [Search & Launch](search-and-launch.md)
 
-**What do I set when creating a pod?** Name, template, disk size, billing (pay as you go or a 7/30-day reservation), on demand or interruptible, optionally a network volume and secrets.
+**What is Best Value?** The default sort: a score per dollar that counts speed, memory, hardware generation, disk, network and reliability against the hourly price. → [Best Value](search-and-launch.md#best-value)
+
+**Why are some offers dimmed?** They are below the minimum requirements of your selected template. You can still create on them, or tick **Only offers that fit**. → [Template matching](search-and-launch.md#template-matching)
+
+**What do I set when creating a pod?** Name, template, disk size, billing (pay as you go or a 7/30-day reservation), on demand or interruptible, a key or token when the template asks for one, optionally a network volume and secrets.
 
 **On demand, interruptible or reserved?** On demand for anything that must stay up. Interruptible (about half price) for work that can pause and resume. Reserved (7 or 30 days, discounted, paid up front) when you'll use the same GPU for a long time. → [Interruptible Pods & Reservations](interruptible-and-reservations.md)
 
@@ -40,6 +44,8 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 **Pod disk or network volume?** Pod disk for temporary data. Network volume for data that must outlive the pod. → [Storage](storage-and-cloud-sync.md)
 
+**How do I copy data between a pod and S3, R2 or another pod?** **Copy files** on the pod, or **Resources → File Transfers**. Nothing is installed in the pod. → [File Transfers](file-transfers.md)
+
 **I forgot my volume passphrase.** The data can't be recovered.
 
 **Can two pods use one volume?** No, one pod at a time.
@@ -48,7 +54,9 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 **Clone or create?** Clone when an existing template is close, create for your own image.
 
-**Where do API tokens go?** In [Secrets](secrets.md), attached at launch, never in template text.
+**Where do API tokens go?** Never in template text. Leave the variable empty in the template and type the key in the Create Pod dialog, or keep it in [Secrets](secrets.md) and attach it at launch.
+
+**Can I make a template from a running pod?** Yes: **Save as template** on the pod. → [Templates](templates.md#save-as-template)
 
 ## Clusters
 
@@ -56,14 +64,16 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 ## Account and billing
 
-**How do I pay?** Card or crypto via Stripe, or PayPal, under Settings → Billing. One top-up of $50 or more gets a bonus. → [Billing](billing.md)
+**How do I pay?** Card or crypto via Stripe, or PayPal, under Settings → Add credit. One top-up of $50 or more gets a bonus. → [Billing](billing.md)
 
 **Am I billed for full hours?** No. Prices are per hour, but you pay for the exact time, with no minimum. → [Billing](billing.md)
 
 **What happens at zero balance?** We e-mail you before your credit runs out. At zero, running pods stop. Stopped pods and paused interruptible pods are **destroyed, with their disks, as soon as your credit reaches $0**; there is no further notice. → [Billing](billing.md)
 
-**API access for scripts?** Create a scoped key under Settings → Keys, and revoke it when it's no longer needed. → [API Documentation](../api-and-cli/api-documentation.md)
+**API access for scripts?** Create a scoped key under Settings → API keys, and revoke it when it's no longer needed. → [API Documentation](../api-and-cli/api-documentation.md)
+
+**Can my own system be told when a pod stops?** Yes: add a webhook under **Account → Events & Webhooks**. → [Events & Webhooks](events-and-webhooks.md)
 
 **How do I get help?** Open a ticket on the [Support](https://console.quickpod.io/support) page; replies also arrive by e-mail.
 
-**How do I protect my account?** Turn on 2FA or add a passkey (Settings → Security), use secrets for credentials, keep ports private, and never share keys. The QuickPod team never asks for passwords, codes or keys.
+**How do I protect my account?** Turn on 2FA or add a passkey (Settings → Two-factor authentication, Settings → Passkeys), use secrets for credentials, keep ports private, and never share keys. The QuickPod team never asks for passwords, codes or keys.
