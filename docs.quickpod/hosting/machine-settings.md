@@ -104,7 +104,7 @@ Renters get 50 GB of traffic free per pod per month. Traffic beyond that is bill
 * Reliability rises while your machine reports in and falls while it's offline. Going offline costs an extra penalty and sends you an e-mail.
 * Search shows each machine's reliability and a launch-success badge (new machines show **New** or **Limited history**), and renters can sort by reliability.
 * Machines that stay offline or unlisted for more than a day lose their free offers until they're back.
-* If the pod guard is missing on a machine, the machine is unlisted automatically and listed again when the guard is back.
+* If the pod guard is missing on a machine, the machine is unlisted automatically and listed again when the guard is back. Until then, listing it by hand is refused. See [Host Health Checks](health-checks.md#pod-guard).
 
 ## Maintenance
 
