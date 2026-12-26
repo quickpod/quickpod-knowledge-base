@@ -28,7 +28,7 @@ Earn by renting out your GPU or CPU machines to QuickPod users. Start at [Become
 | Earnings | `/earnings` | payout methods, payout history, invoices, daily earnings |
 | My Store | `/my-store` | your public storefront: banner, logo, name |
 | Occupancy | [/occupancy](https://console.quickpod.io/occupancy) | marketplace-wide supply and occupancy |
-| Events & Webhooks | `/events` | machine offline / back online events, also sent to your own endpoint ([Events & Webhooks](../console/events-and-webhooks.md)) |
+| Events & Webhooks | `/events` | rentals starting and ending on your machines, machine state and health, fee and payout changes, also sent to your own endpoint ([Events & Webhooks](../console/events-and-webhooks.md)) |
 
 Hosting, Contracts, Earnings and My Store are in the **Host Dashboard** group of the sidebar. The top bar shows your **Earn Rate**: what your machines earn per hour right now.
 
