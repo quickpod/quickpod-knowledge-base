@@ -26,7 +26,7 @@ The examples below use `quickpod-cli`. The installer also links the shorter name
 
 ## Authentication
 
-The CLI signs in with a **secure API key** (create it under Settings → Keys, see [API Documentation](api-documentation.md)). Accounts are created in the console.
+The CLI signs in with a **secure API key** (create it under Settings → API keys, see [API Documentation](api-documentation.md)). Accounts are created in the console.
 
 ```bash
 export QUICKPOD_API_KEY="qpk_..."          # for scripts and CI

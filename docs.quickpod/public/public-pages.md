@@ -6,8 +6,8 @@ These console pages open without logging in and can be linked freely.
 
 * [GPU Search](https://console.quickpod.io/) and [CPU Search](https://console.quickpod.io/cpu-pod-search)
 * [Templates](https://console.quickpod.io/templates)
-* [Guided Wizard](https://console.quickpod.io/guided-wizard): five-step launch helper
-* [GPU Catalog](https://console.quickpod.io/gpu-types), and one page per model (`/gpu-types/<model>`)
+* [Guided Wizard](https://console.quickpod.io/guided-wizard): four-step launch helper that recommends a machine
+* [GPU Types](https://console.quickpod.io/gpu-types), and one page per model (`/gpu-types/<model>`)
 
 ## Marketplace
 

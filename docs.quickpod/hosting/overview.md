@@ -23,21 +23,25 @@ Earn by renting out your GPU or CPU machines to QuickPod users. Start at [Become
 
 | Page | Route | What it's for |
 | --- | --- | --- |
-| Hosting | `/hosting` | machines, prices, listing, advanced settings, add machine |
+| Hosting | `/hosting` | machines, prices, listing, advanced settings, add machine, maintenance or takedown notice |
 | Contracts | `/contracts` | pods running on your machines and what they earn |
 | Earnings | `/earnings` | payout methods, payout history, invoices, daily earnings |
-| My Store | `/my-store` | your public storefront |
+| My Store | `/my-store` | your public storefront: banner, logo, name |
 | Occupancy | [/occupancy](https://console.quickpod.io/occupancy) | marketplace-wide supply and occupancy |
+| Events & Webhooks | `/events` | machine offline / back online events, also sent to your own endpoint ([Events & Webhooks](../console/events-and-webhooks.md)) |
+
+Hosting, Contracts, Earnings and My Store are in the **Host Dashboard** group of the sidebar. The top bar shows your **Earn Rate**: what your machines earn per hour right now.
 
 ## Your responsibilities
 
 * Keep machines online, cool and healthy: reliability affects your ranking, your participation level depends on the units you keep active, and reserved time a machine misses is refunded to the renter.
-* Unlist before maintenance, and avoid taking machines offline while pods run.
+* Before maintenance or before you remove a machine, announce it with **Schedule maintenance or takedown** ([Machine Settings & Pricing](machine-settings.md#maintenance)), and avoid taking machines offline while pods run.
 * Never try to access renters' pods or data.
+* Follow the host rules of the [Acceptable Use Policy](../legal/acceptable-use.md). Your machines may also be rented by customers of resellers QuickPod has approved; you earn the same on those rentals.
 * Keep host machines separate from your personal or business systems.
 
-See the [Hosting Agreement](hosting-agreement.md).
+See the [Hosting Agreement](hosting-agreement.md) and the [Acceptable Use Policy](../legal/acceptable-use.md).
 
 ## Help
 
-Open a ticket on the console's [Support](https://console.quickpod.io/support) page. The host channels on [Discord](https://discord.gg/quickpod) unlock after you link your Discord account in the console (Settings → Account). You can also e-mail help@quickpod.io.
+Open a ticket on the console's [Support](https://console.quickpod.io/support) page. The host channels on [Discord](https://discord.gg/quickpod) unlock after you link your Discord account in the console (Settings → Profile). You can also e-mail help@quickpod.io.

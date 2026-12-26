@@ -2,6 +2,22 @@
 
 A summary of recent changes. Each topic has more detail in the docs snapshot under `docs.quickpod/` or in the other pages of this knowledge base.
 
+## Console update of 25 and 26 December 2026
+
+Details are in the docs snapshot: `docs.quickpod/console/search-and-launch.md`, `pods.md`, `templates.md`, `settings.md`, `billing.md`, `file-transfers.md`, `events-and-webhooks.md` and `docs.quickpod/hosting/machine-settings.md`.
+
+- Search: GPU and CPU offers open sorted by Best Value, a score per dollar. Offers are compact bands that open on click, with "Expand all". Identical CPU offers of one machine are one tile with a count.
+- The GPU list and the CPU list keep their own filters and their own selected template.
+- Template matching: offers below the selected template's minimums are dimmed; "Only offers that fit" hides them.
+- File Transfers (Resources > File Transfers, or "Copy files" on a pod): copy a folder between a running pod and S3-compatible cloud storage, or from one pod to another. Nothing is installed in the pod.
+- Events & Webhooks (Account > Events & Webhooks): a history of pod and machine events, and signed webhooks to your own HTTPS endpoint.
+- Low-balance e-mail, on by default; change it under Settings > Balance alerts.
+- Settings has one section per topic, each at `/settings?tab=<id>`. "Auto Recharge" is now "Auto top-up"; "GPU Catalog" is now "GPU Types".
+- Pods page: spend per hour at the top, all actions on one line, Save as template.
+- Global search with Ctrl+K finds pods, templates, offers, pages and docs.
+- Community template creators earn 1% credit on what other accounts spend with their template.
+- Hosts: machine cards show the machine's own IP address (only the host sees it), a notice when a machine goes offline, and "Schedule maintenance or takedown" to warn renters before a machine goes offline or leaves.
+
 ## Renting and pods
 
 - Billing is by exact time. Prices are per hour, but there is no minimum and nothing is rounded up to a full hour.
@@ -27,7 +43,7 @@ A summary of recent changes. Each topic has more detail in the docs snapshot und
 
 - Encrypted network volumes are available on the Storage page: $0.05 per GB per month, 1 to 500 GB each, up to 5 volumes and 500 GB per account.
 - The passphrase never leaves the browser. A lost passphrase means lost data.
-- Cloud Sync (S3, Backblaze B2, Dropbox, Google Drive) has been retired.
+- Cloud Sync (S3, Backblaze B2, Dropbox, Google Drive) has been retired. To copy files to or from S3-compatible storage, use File Transfers.
 
 ## Credit, rewards and offers
 
@@ -37,7 +53,7 @@ A summary of recent changes. Each topic has more detail in the docs snapshot und
 - $1 trial credit for linking a card with Stripe, once per card.
 - A first top-up offer of 10% extra credit can appear for accounts that have never paid.
 - PayPal top-ups are available on the Add Credits card.
-- Auto Recharge has its own On/Off switch and is off by default.
+- Auto top-up (formerly Auto Recharge) has its own On/Off switch and is off by default.
 - Balance warnings by e-mail at about 24 hours and about 4 hours of credit left.
 
 ## Account and sign-in

@@ -7,7 +7,7 @@ QuickPod is prepaid. Credit is added under Settings, Billing, or inside the Crea
 - Card payment with Stripe.
 - Crypto payment with Stripe. A 1.5% fee is added at checkout.
 - PayPal. PayPal's fee is deducted from the credit, so the credit added is the amount paid minus PayPal's fee. New PayPal payers start with a lower limit per top-up.
-- Auto Recharge: a separate On/Off switch, off by default. It tops up with a set amount (at least $10) when the credit falls below a set value. Linking a card does not switch it on.
+- Auto top-up (formerly Auto Recharge): a separate On/Off switch, off by default. It tops up with a set amount (at least $10) when the credit falls below a set value. Linking a card does not switch it on.
 
 Credits are non-refundable.
 

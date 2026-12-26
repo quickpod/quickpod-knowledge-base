@@ -2,6 +2,10 @@
 
 Open **Hosting → your machine**. Everything here is per machine.
 
+## Machine cards
+
+The Hosting page shows one slim card per machine: name, GPU or CPU model, state, reliability, CUDA version and earnings. Each card also shows the **Machine IP Address**, the machine's own address. Only you, the host, see it.
+
 ## Listing
 
 The listing is an **On/Off** switch (with a confirmation). To list a machine, prices must be above zero, **Min GPUs** at least 1 and **Max Duration** at least 1 day.
@@ -88,6 +92,7 @@ Privileged pods are no longer offered on any machine, and the setting can't be s
 ## Machine reports and offline machines
 
 * Reports from renters appear in a **Machine Reports** banner on the machine. You can mark them as read or clear them. Reports the QuickPod team resolved are hidden.
+* When a machine goes offline you get a notification and an e-mail. With a webhook you can also have `machine.offline` and `machine.online` sent to your own system ([Events & Webhooks](../console/events-and-webhooks.md)). Renters with a running pod on the machine get a notification too, and another when it is back.
 * **Forget** on an offline machine hides it from the Hosting page at once instead of 24 hours after it was last seen. Nothing is deleted, and it appears again when it comes back online.
 
 ## Bandwidth
@@ -104,3 +109,20 @@ Renters get 50 GB of traffic free per pod per month. Traffic beyond that is bill
 ## Maintenance
 
 Unlist before maintenance. Unlisting stops new rentals, but running pods and reservations still count: avoid taking a machine offline while renters use it.
+
+### Schedule maintenance or takedown
+
+When a machine has to go offline, or leaves QuickPod, announce it: **Schedule maintenance or takedown** in the machine's settings. You choose the kind and the time; QuickPod writes the message to the renters.
+
+| Kind | At the time |
+| --- | --- |
+| **Temporary maintenance** | pods still running on the machine are stopped by QuickPod |
+| **Permanent takedown** | all pods on the machine are destroyed and their data is lost; the machine cannot be listed afterwards |
+
+* Renters with pods on the machine are told at once, by e-mail and in the console, to back up their data and move their pods, and are reminded before the time. You see how many renters and pods are on the machine, never who.
+* While renters have pods on the machine there is a minimum notice: the dialog shows the earliest time you can choose. The time can be at most 30 days ahead. With no renter on the machine, the minimum notice does not apply.
+* The machine is unlisted at once and cannot be listed while the notice is active.
+* You can change the notice to a later time or the other kind (renters are told again), or cancel it.
+* **Keep the machine online for at least one hour after the announced time**, so that the pods are stopped or removed before you switch it off.
+* After maintenance, end the notice and list the machine again yourself: it is not listed automatically.
+* A takedown while renters have pods on the machine lowers the machine's reliability score, as going offline does.

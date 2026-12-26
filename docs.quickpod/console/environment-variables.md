@@ -8,7 +8,7 @@ QuickPod sets these variables in every Docker pod. Use them in a template's star
 | `QUICKPOD_PORT_<port>` | external port mapped to an internal port, e.g. with `-p 3000:3000` you might get `QUICKPOD_PORT_3000=41000` |
 | `CONTAINER_LABEL` | the pod's name (its identifier) |
 | `GPU_COUNT` | number of GPUs in the pod |
-| `SSH_PUBLIC_KEY` | the SSH public key(s) saved in your account (Settings → Keys) |
+| `SSH_PUBLIC_KEY` | the SSH public key(s) saved in your account (Settings → SSH keys) |
 | `JUPYTER_PASSWORD` | Jupyter token, for QuickPod images. Jupyter always asks for it; the Connect dialog passes it for you |
 | `NVIDIA_DRIVER_CAPABILITIES` | `compute,utility,video` on GPU pods |
 | `<Env Var File>` | for secrets attached with an Env Var File name, the path of the secret file (see [Secrets](secrets.md)) |

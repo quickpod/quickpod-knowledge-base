@@ -28,7 +28,7 @@ Add $50 or more in ONE top-up and extra credit is added on top:
 - from $250: 5%
 - from $500: 7%
 
-It applies to every payment method and to Auto Recharge. A refunded top-up takes its bonus back. Bonus credit is for use on the platform and cannot be paid out.
+It applies to every payment method and to Auto top-up. A refunded top-up takes its bonus back. Bonus credit is for use on the platform and cannot be paid out.
 
 ## Free storage by trust level
 
