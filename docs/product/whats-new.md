@@ -2,6 +2,12 @@
 
 A summary of recent changes. Each topic has more detail in the docs snapshot under `docs.quickpod/` or in the other pages of this knowledge base.
 
+## Host health checks (26 December 2026)
+
+- New docs page for hosts, `docs.quickpod/hosting/health-checks.md`: the commands an Ubuntu host can run to check a machine (services, GPU, disk, docker, logs, pod guard), what to avoid, and what to send support.
+- Contracts: a pod with status "exited" is stopped; its disk stays on the host's machine and earns the storage rate until the renter starts or deletes it.
+- A machine that was unlisted because its pod guard is not in force is listed again automatically; listing it by hand is refused until then.
+
 ## Console update of 25 and 26 December 2026
 
 Details are in the docs snapshot: `docs.quickpod/console/search-and-launch.md`, `pods.md`, `templates.md`, `settings.md`, `billing.md`, `file-transfers.md`, `events-and-webhooks.md` and `docs.quickpod/hosting/machine-settings.md`.
