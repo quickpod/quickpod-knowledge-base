@@ -25,6 +25,94 @@ The **Events** list shows each event with the pod or machine it concerns and the
 | File transfer failed | `transfer.failed` |
 | File transfer stopped | `transfer.cancelled` |
 
+## Events for hosts
+
+A host account also gets events about its machines, the rentals on them and the account itself. A rental on your machine is called a **contract**, as on the [Contracts](../hosting/contracts.md) page.
+
+**Host events never say who rents or what runs.** They carry your own machine, offer and GPUs, the contract number, the resources allocated and the prices. They do not carry the renter, the pod's name or id, the image, command, environment, ports, logs or error texts.
+
+### Rentals
+
+| Event | Kind |
+| --- | --- |
+| Rental created on your machine | `contract.created` |
+| Rental running | `contract.running` |
+| Rental stopped (billed at the storage rate from then) | `contract.stopped` |
+| Rental ended | `contract.terminated` |
+| A rental could not be created, started or stopped on your machine | `contract.failed` |
+
+`data` of `contract.created`, `contract.running`, `contract.stopped` and `contract.terminated`:
+
+```json
+{
+  "id": 5678,
+  "type": "contract.created",
+  "created_at": "2026-12-27T10:15:00Z",
+  "machine_id": 15625,
+  "data": {
+    "contract_id": 3507725,
+    "offer_id": 74959744,
+    "hostname": "my-rig",
+    "type": "GPU",
+    "state": "created",
+    "gpu_uuids": ["GPU-74d09c8a-7c84-4f27-c60f-e197047f3440"],
+    "threads": 15,
+    "memory_gb": 25,
+    "disk_gb": 40,
+    "hourly_price": 0.21,
+    "storage_price": 0.004
+  }
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `contract_id` | the number of the rental on the Contracts page |
+| `offer_id` | your offer that was rented |
+| `hostname` | the machine's name |
+| `type` | `GPU` or `CPU` |
+| `state` | `created`, `running`, `stopped` or `terminated` |
+| `gpu_uuids` | the UUIDs of your GPUs given to the rental, as `nvidia-smi` shows them; empty for a CPU rental |
+| `threads` | CPU threads allocated |
+| `memory_gb` | memory allocated, in GB |
+| `disk_gb` | disk size allocated, in GB |
+| `hourly_price`, `storage_price` | the rates the Contracts page shows |
+
+`contract.running` is sent once for each start. `contract.failed` carries `contract_id`, `offer_id`, `hostname`, `type` and `stage` (`create`, `start`, `stop`, `restart`, `reset`, `destroy` or `other`): check Docker and the GPU driver on the machine.
+
+### Machines
+
+| Event | Kind | `data` besides `hostname` |
+| --- | --- | --- |
+| Not heard from for 5 minutes (off the marketplace from then) | `machine.heartbeat_missed` | `last_heartbeat_at` |
+| Went offline / back online | `machine.offline`, `machine.online` | |
+| Listed / unlisted | `machine.listed`, `machine.unlisted` | |
+| Verified / lost the verified mark | `machine.verified`, `machine.unverified` | |
+| Number of GPUs changed | `machine.gpus_changed` | `gpus_before`, `gpus_now` |
+| Reliability fell below the alert level (80) / is back above it | `machine.reliability_low`, `machine.reliability_recovered` | `reliability`, `threshold` |
+| Pod guard not in force / in force again | `machine.pod_guard_missing`, `machine.pod_guard_restored` | |
+| Maintenance or takedown announced, started, completed, withdrawn | `machine.takedown_scheduled`, `machine.takedown_in_effect`, `machine.takedown_completed`, `machine.takedown_cancelled` | `takedown_id`, `kind` (`maintenance` or `permanent`), `takedown_at` |
+| Got / lost the Secured badge | `machine.secured`, `machine.secured_lost` | |
+| A GPU is in use outside QuickPod / free again | `machine.gpu_held_externally`, `machine.gpu_released` | `gpu_uuid` |
+| Interruptible rentals paused / taken again | `machine.paused`, `machine.resumed` | `source`, `mode` |
+| Disk space running low | `machine.disk_low` | `free_gb`, `threshold_gb` |
+| Network speed looks degraded | `machine.network_degraded` | `download_mbps`, `upload_mbps` |
+| Listed machine has too few ports | `machine.ports_insufficient` | `ports` |
+| Idle GPUs still have memory in use | `machine.gpu_vram_held` | `idle_gpus` |
+
+A machine that stops reporting gives `machine.heartbeat_missed` after 5 minutes and `machine.offline` after about 15. The four health events at the end are sent at most once a day for a machine while the condition lasts.
+
+### Account
+
+| Event | Kind | `data` |
+| --- | --- | --- |
+| Platform fee changed | `host.fee_changed` | `fee_percent_before`, `fee_percent_now` |
+| Platform fee about to change | `host.fee_at_risk` | `fee_percent_now` |
+| Payout method changed | `host.payout_method_changed` | `method` |
+| Earnings of the day before (UTC) | `host.earnings_daily` | `date`, `earnings` |
+
+If you did not change your payout method yourself, contact support at once.
+
 ## Webhooks
 
 A webhook is an address of yours that gets each event as an HTTPS `POST` with a JSON body.
@@ -49,7 +137,7 @@ An account can have up to **5 webhooks**. Events from before a webhook was added
 }
 ```
 
-`pod_uuid` is present for pod events and `machine_id` for machine events. `data` holds details of the event.
+`pod_uuid` is present for pod events and `machine_id` for machine events and for a host's contract events (which never carry a `pod_uuid`). `data` holds details of the event.
 
 Each request carries these headers:
 
