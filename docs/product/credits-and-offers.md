@@ -29,7 +29,7 @@ QuickPod sometimes sends a personal link (the address starts with `https://conso
 
 ## Refer and Earn
 
-When a referred friend's first payment is $20 or more, both get $5 in credit, and the referrer earns 2.5% of what the friend spends for 6 months. A referral link is remembered for 30 days.
+When a referred friend's first payment is $20 or more, both get $5 in credit, and the referrer earns 2.5% of what the friend spends in the 6 months after sign-up. The commission is paid in cash; the referrer's account fee (25% for new accounts) is taken off at payout, so about 1.9% is received with a 25% fee and 2% with a 20% fee. A referral link is remembered for 30 days.
 
 ## Running low
 

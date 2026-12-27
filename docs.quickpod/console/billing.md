@@ -75,7 +75,7 @@ Invite friends from [Refer & Earn](https://console.quickpod.io/refer):
 
 * When a friend's first payment is $20 or more, you each get **$5 in credit**.
 * On top of that you earn **2.5%** of everything the friend spends in the **6 months after they sign up** (the 6 months count from the sign-up day, not from the first payment).
-* Referral earnings are paid out as cash through Stripe, Wise or PayPal. The page shows pending and paid amounts and your recent referrals.
+* Referral earnings are paid out as cash through Stripe, Wise or PayPal, every Monday when your balance is above $20. Your account fee (25% for new accounts) is taken off at payout, also from referral earnings: with a 25% fee you receive about 1.9% of what the friend spends, with a 20% fee 2%. The page shows pending and paid amounts and your recent referrals.
 * A referral link is remembered for 30 days.
 
 **Community templates:** share a template of yours with the community and you earn **1% of what other accounts spend** on pods launched from it, paid as credit once a day, for as long as it stays a community template. Your own pods do not count. See [Templates](templates.md#earn-from-community-templates).
