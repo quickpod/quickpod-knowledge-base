@@ -87,7 +87,7 @@ A host account also gets events about its machines, the rentals on them and the 
 | Not heard from for 5 minutes (off the marketplace from then) | `machine.heartbeat_missed` | `last_heartbeat_at` |
 | Went offline / back online | `machine.offline`, `machine.online` | |
 | Listed / unlisted | `machine.listed`, `machine.unlisted` | |
-| Verified / lost the verified mark | `machine.verified`, `machine.unverified` | |
+| Marked **Tested** / lost the Tested mark | `machine.verified`, `machine.unverified` | |
 | Number of GPUs changed | `machine.gpus_changed` | `gpus_before`, `gpus_now` |
 | Reliability fell below the alert level (80) / is back above it | `machine.reliability_low`, `machine.reliability_recovered` | `reliability`, `threshold` |
 | Pod guard not in force / in force again | `machine.pod_guard_missing`, `machine.pod_guard_restored` | |

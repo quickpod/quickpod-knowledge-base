@@ -26,7 +26,7 @@
 
 | Section | Filters |
 | --- | --- |
-| Host and machine | Host ID, Machine ID (several, separated by commas or spaces), Verified machines only, QuickOS Appliance only |
+| Host and machine | Host ID, Machine ID (several, separated by commas or spaces), Tested machines only, Verified hosts only, QuickOS Appliance only |
 | Location and system | Countries, Operating system (Any, Linux, Windows) |
 | Rental | Pod type offered (Any, On demand, Interruptible), Reservation discount offered |
 | Reliability | Min reliability (%), Min launch success (%) |
@@ -72,7 +72,10 @@ Other labels on offers:
 * **On-demand occupied** / **Interruptible occupied:** the hardware is in use. An offer that runs an interruptible pod can still be rented on demand (the interruptible pod is then paused), so it is listed twice.
 * **Interruptible only:** the machine takes interruptible pods only.
 * **Host is using this machine:** paused by its host; Create is disabled until it is free.
-* **Secure Host**, **Verified**, **Volumes** (a network volume can be attached).
+* **Secure Host:** the machine runs QuickOS Appliance and proves it every hour.
+* **Tested:** QuickPod checked the machine for reliability and performance. (Called "Verified" before December 2026.)
+* **Verified host:** the host confirmed a mobile phone number with QuickPod by text message. It is about the host, not the machine's speed or security, and the number is never shown.
+* **Volumes:** a network volume can be attached.
 
 **Hide for 30 days** on an open offer tile hides that machine from your search results. Only your own view changes, and a note shows how many machines you have hidden.
 

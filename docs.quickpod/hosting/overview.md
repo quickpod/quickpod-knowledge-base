@@ -18,6 +18,7 @@ Earn by renting out your GPU or CPU machines to QuickPod users. Start at [Become
 * **Signed updates:** the host software updates itself every hour and only installs updates signed by QuickPod.
 * **Pod guard:** the host software protects renters' pods. Access into a pod from the host is refused or recorded, and a machine whose guard is missing is unlisted automatically until the guard is back.
 * **Secure Host:** machines on the QuickOS Appliance are verified hourly and earn the **Secure Host** badge, which renters can filter for. See [Secure Host & QuickOS Appliance](secure-host.md).
+* **Verified host:** confirm a mobile number by text message under **Settings → Profile → Host verification**, and all your machines show the **Verified host** badge. It is optional. The number is stored encrypted and never shown to renters; removing it removes the badge.
 
 ## Host pages in the console
 

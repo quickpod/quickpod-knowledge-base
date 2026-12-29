@@ -31,7 +31,7 @@ Rates under 20% are for hosts who invest in large fleets.
 * GPUs with less than 16 GB and smaller CPU machines can be rented out and earn as usual, but they do not count as units.
 * On a GPU machine only the GPUs count, not its CPU threads.
 
-A unit counts while its machine is **online, listed for rent and verified**, and the GPU itself is online. A rented machine counts: being rented is the point.
+A unit counts while its machine is **online, listed for rent and marked Tested by QuickPod**, and the GPU itself is online. A rented machine counts: being rented is the point.
 
 ## How your week is measured
 
