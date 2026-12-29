@@ -58,7 +58,7 @@ quickpod-cli search gpu --type A100 --max-hourly 2.5
 quickpod-cli search cpu --max-hourly 0.25 --min-count 8 --location US
 ```
 
-More filters: `--min-reliability`, `--occupied`, `--min-hourly`, `--max-count`, `--verified-only`, `--limit` (default 25), `--sort`, `--desc`.
+More filters: `--min-reliability`, `--occupied`, `--min-hourly`, `--max-count`, `--verified-only` (machines marked Tested), `--limit` (default 25), `--sort`, `--desc`.
 
 ## Pods
 

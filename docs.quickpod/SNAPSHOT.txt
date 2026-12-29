@@ -1,3 +1,3 @@
 Snapshot of the published QuickPod docs (https://docs.quickpod.io).
-Source commit: bde5b66 (2026-12-27)
+Source commit: 984dfa5 (2026-12-29)
 Do not edit here: change the docs, then run sync-docs.sh.

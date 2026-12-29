@@ -11,7 +11,7 @@ USE OF HARDWARE
 
 HARDWARE AS A SERVICE PAYMENTS&#x20;
 
-Hardware will be rented out to quickpod customers for AI, ML and other lawful computing purposes permitted by the Acceptable Use Policy, hosts will be paid out the accrued payments minus the platform fee. Payments shall be made by paypal, stripe or wise, in case a valid payment method is not put on file payments will be held back until such information is provided. There is no fixed payout schedule when substantial payouts have accumulated we run the payout batches.&#x20;
+Hardware will be rented out to quickpod customers for AI, ML and other lawful computing purposes permitted by the Acceptable Use Policy, hosts will be paid out the accrued payments minus the platform fee. Payments shall be made by paypal, stripe or wise, in case a valid payment method is not put on file payments will be held back until such information is provided. Payouts are run every Monday for Hosts whose accrued payments are above $20; smaller amounts are carried over to a later payout. A payout may be delayed by a public holiday, by the payment provider, or while QuickPod reviews earnings under this Agreement.&#x20;
 
 PLATFORM FEE AND HOST PARTICIPATION PROGRAM
 
