@@ -1,6 +1,6 @@
 # Adding Credit, Trial Credit and Offers
 
-QuickPod is prepaid. Credit is added under Settings, Billing, or inside the Create Pod dialog when the credit is too low.
+QuickPod is prepaid. Credit is added under Settings → Add credit, or inside the Create Pod dialog when the credit is too low.
 
 ## Ways to add credit
 
