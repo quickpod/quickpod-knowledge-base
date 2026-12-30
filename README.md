@@ -13,6 +13,7 @@ This repository stores the public knowledge base used by QuickPod Assistant.
 - `docs/product/`: product overviews, recent changes, rewards, credit and offers.
 - `docs/guides/`: step-by-step user workflows.
 - `docs/faq/`: common user questions and short answers.
+- `docs/answers/`: one short page per question, titled in the words users type. Search is by keyword and pages are cut into pieces of about 1,400 characters, so keep each page under that and on one topic.
 - `docs/policies/`: what may and may not be stored here.
 - `docs.quickpod/`: snapshot of the published docs (docs.quickpod.io), written by `sync-docs.sh`. Do not edit it by hand.
 - `qa/`: curated JSONL training pairs for optional LoRA/SFT.
