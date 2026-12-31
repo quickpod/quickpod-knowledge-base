@@ -57,4 +57,4 @@ See [Connect to your pod](guides/setup-ssh-server-on-pod.md).
 
 You pay for the exact time a pod runs, not for full hours.
 
-We e-mail you before your credit runs out. At zero, running pods are stopped. Stopped pods and paused interruptible pods are **destroyed, with their disks, as soon as your credit reaches $0**; there is no further notice. See [Billing](console/billing.md).
+We e-mail you before your credit runs out. At zero, running pods are stopped. Stopped pods and paused interruptible pods are **destroyed, with their disks, when your credit reaches $0**. You get a last e-mail about an hour before; add credit within that hour to keep them. See [Billing](console/billing.md).

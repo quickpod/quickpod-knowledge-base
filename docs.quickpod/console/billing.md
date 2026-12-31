@@ -42,7 +42,7 @@ The Create Pod dialog shows the current prices and bandwidth terms before you re
 
 1. **Before:** we e-mail you when your credit lasts about 24 hours at your current spend, and again at about 4 hours. With Auto top-up on you get only the second one. Pods that use up your credit faster than that may give you less notice.
 2. **Credit nearly used up:** running pods are **stopped** automatically, and you get an e-mail. Stopped pods keep billing their disk from what credit is left.
-3. **Credit at $0:** your stopped pods are **destroyed**, and their disks with them, at the next billing run (every 15 minutes). There is **no further e-mail and no grace period**, and this can't be undone. The same goes for a **paused interruptible pod**: with no credit it is destroyed instead of waiting to resume. A pod inside a prepaid reservation stays until the reservation ends.
+3. **Credit at $0:** your stopped pods are **destroyed**, and their disks with them, at the next billing run (every 15 minutes). You get **one last e-mail about an hour before**; without new credit by then, the pods are gone and this can't be undone. The same goes for a **paused interruptible pod**: with no credit it is destroyed instead of waiting to resume. A pod inside a prepaid reservation stays until the reservation ends.
 
 The low-credit warnings also appear in your [notifications](notifications.md). You can also get a **low-balance e-mail** at an amount of your own, see [Low-balance e-mail](#low-balance-e-mail) below.
 

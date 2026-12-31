@@ -68,7 +68,7 @@ Short answers to "which operation should I use?". Each answer links to the page 
 
 **Am I billed for full hours?** No. Prices are per hour, but you pay for the exact time, with no minimum. → [Billing](billing.md)
 
-**What happens at zero balance?** We e-mail you before your credit runs out. At zero, running pods stop. Stopped pods and paused interruptible pods are **destroyed, with their disks, as soon as your credit reaches $0**; there is no further notice. → [Billing](billing.md)
+**What happens at zero balance?** We e-mail you before your credit runs out. At zero, running pods stop. Stopped pods and paused interruptible pods are **destroyed, with their disks, when your credit reaches $0**. You get a last e-mail about an hour before; add credit within that hour to keep them. → [Billing](billing.md)
 
 **API access for scripts?** Create a scoped key under Settings → API keys, and revoke it when it's no longer needed. → [API Documentation](../api-and-cli/api-documentation.md)
 
