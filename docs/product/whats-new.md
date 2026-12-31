@@ -21,6 +21,7 @@ Details are in the docs snapshot: `docs.quickpod/console/search-and-launch.md`, 
 
 ## Renting and pods
 
+- An account that has not paid yet (trial credit only) runs 1 pod at a time, up to $1 per hour. The first payment of any size raises this to 10 pods and $5 per hour.
 - Billing is by exact time. Prices are per hour, but there is no minimum and nothing is rounded up to a full hour.
 - Interruptible (spot) pods: typically half the on-demand price, paused when someone rents the hardware on demand, billed only while they run.
 - Prepaid reservations for 7 or 30 days at the host's discount.
