@@ -30,7 +30,8 @@ Details are in the docs snapshot: `docs.quickpod/console/search-and-launch.md`, 
 - When an offer was just taken, the Create Pod dialog proposes free offers with the same hardware. Credit can be added inside the Create Pod dialog.
 - The disk slider in Create Pod is capped at the free disk of the machine.
 - A pod can have a stop limit: a time at which it is stopped by itself. The Pods page shows it as "Stops by itself".
-- Stopped pods and paused interruptible pods are destroyed when the credit reaches $0. There is no grace period.
+- Stopped pods and paused interruptible pods are destroyed when the credit reaches $0. A last e-mail goes out about an hour before.
+- Since 31 December 2026: when a machine has been offline for more than 7 days, the stopped pods on it are deleted, with their disks. The renter gets a console notification per pod. Pods in a prepaid reservation and pods on a machine in announced maintenance are left alone.
 - Bandwidth: 50 GB free per pod per month, then $10 per TB.
 - Privileged access is no longer available on any machine.
 
