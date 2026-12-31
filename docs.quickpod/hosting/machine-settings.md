@@ -93,6 +93,7 @@ Privileged pods are no longer offered on any machine, and the setting can't be s
 
 * Reports from renters appear in a **Machine Reports** banner on the machine. You can mark them as read or clear them. Reports the QuickPod team resolved are hidden.
 * When a machine goes offline you get a notification and an e-mail. With a webhook you can also have `machine.offline` and `machine.online` sent to your own system ([Events & Webhooks](../console/events-and-webhooks.md)). Renters with a running pod on the machine get a notification too, and another when it is back.
+* **Offline for more than 7 days:** renters' stopped pods on the machine are deleted and the renters are told. Pods inside a prepaid reservation are left alone, and so are all pods while a maintenance you announced is scheduled or in effect: for a longer planned absence, use **Schedule maintenance or takedown** (below).
 * **Forget** on an offline machine hides it from the Hosting page at once instead of 24 hours after it was last seen. Nothing is deleted, and it appears again when it comes back online.
 
 ## Bandwidth

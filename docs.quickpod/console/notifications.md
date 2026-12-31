@@ -14,6 +14,7 @@ Notices worth knowing:
 
 * **Machine of your pod offline / back online** (category Pods): when the machine of a running pod goes offline, and once more when it is back. A pod gets at most one "offline" notice an hour.
 * **Machine offline** (hosts): when one of your machines goes offline. You also get an e-mail.
+* **Your stopped pod was deleted** (category Pods): when a machine has been offline for more than 7 days, your stopped pods on it are deleted ([Pods](pods.md)). One notice per pod, in the console only; it is not sent while Pods is muted.
 * **Maintenance or takedown** announced by a host for a machine with pods of yours.
 * **Low credit** (category Billing).
 
