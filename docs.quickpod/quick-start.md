@@ -13,7 +13,7 @@ QuickPod is prepaid. Go to **Settings → Add credit** (or click your balance in
 * **Card** via Stripe, **crypto** via Stripe (a 1.5% fee is added at checkout), or **PayPal** (PayPal's fee is deducted from the credit).
 * **Top-up bonus:** one top-up of $50 or more gets 2% to 7% extra credit. See [Trust Levels, Pod Quota & Rewards](console/rewards-and-trust-levels.md).
 * **Trial:** new accounts can link a card (nothing is charged) and get **$1 of free credit**, once per card. Prepaid cards don't qualify, and the trial isn't offered in every country.
-* **New accounts** can run up to 3 pods at a total of $1 per hour. The quota rises with your trust level from the first payment on.
+* **New accounts** can run 1 pod at a time, up to $1 per hour, until the first payment. The quota rises with your trust level from the first payment on.
 * **Auto top-up** is a separate On/Off switch (**Settings → Auto top-up**). Linking a card never turns it on.
 * **Low-balance e-mail:** you get an e-mail when your credit falls below $5. Change the amount or switch it off under **Settings → Balance alerts**.
 

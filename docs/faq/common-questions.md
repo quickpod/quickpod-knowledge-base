@@ -14,7 +14,7 @@ Running pods are stopped when the credit is nearly used up. When the credit reac
 
 ## Why can't I create another pod?
 
-Either the credit does not cover the first 30 minutes of the pod, or the account is at its pod quota. The quota comes from the trust level (New: 3 pods and $1 per hour in total) and rises by itself as you pay and use the platform.
+Either the credit does not cover the first 30 minutes of the pod, or the account is at its pod quota. The quota comes from the trust level (New: 1 pod, up to $1 per hour) and rises by itself as you pay and use the platform.
 
 ## The GPU I want is not available. What can I do?
 

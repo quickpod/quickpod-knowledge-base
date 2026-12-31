@@ -7,6 +7,6 @@
 5. Open Pods to watch the pod start. Use Connect for web ports, Jupyter, the web terminal and SSH.
 6. Stop the pod to pause compute charges (the disk is still billed), or Destroy it when done.
 
-A new pod needs enough credit for at least its first 30 minutes. New accounts can run up to 3 pods at a total of $1 per hour; the quota rises with the trust level after the first payment.
+A new pod needs enough credit for at least its first 30 minutes. Until the first payment (trial credit only) an account can run 1 pod at a time, up to $1 per hour; the quota rises with the trust level from the first payment on.
 
 Keep data that must outlive a pod on an encrypted network volume (Storage page).
