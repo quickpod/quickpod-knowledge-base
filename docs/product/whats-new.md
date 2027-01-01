@@ -1,4 +1,4 @@
-# What's New on QuickPod (November and December 2026)
+# What's New on QuickPod (November 2026 to January 2027)
 
 A summary of recent changes. Each topic has more detail in the docs snapshot under `docs.quickpod/` or in the other pages of this knowledge base.
 
@@ -68,6 +68,7 @@ Details are in the docs snapshot: `docs.quickpod/console/search-and-launch.md`, 
 ## Hosting
 
 - Host Participation Program: the platform fee starts at 25% and falls in steps to 17% with the units a host keeps active. It started on 7 December 2026.
+- Since 1 January 2027: a machine's reliability goes from 80% to 99% after about one week of uptime, and outages in the first 2 days after the machine is registered cost no points. Later outages cost points as before. Scores were raised on that day to match. Details: `docs.quickpod/hosting/machine-settings.md`, Reliability and ranking.
 - A regular account can be switched to a host account on the Become a Host page. The switch is permanent, and a host account stays a full user account.
 - Windows 11 hosts choose a machine mode: Interruptible or Dedicated (On demand).
 - Hosts open no ports: all access goes through the QuickPod relay. Ubuntu 22.04 is no longer supported.
