@@ -102,7 +102,11 @@ Renters get 50 GB of traffic free per pod per month. Traffic beyond that is bill
 
 ## Reliability and ranking
 
-* Reliability rises while your machine reports in and falls while it's offline. Going offline costs an extra penalty and sends you an e-mail.
+* **Starts at 80%.** A new machine starts at 80% and reaches 99% after about one week of uptime. The last step, from 99% to 99.99%, takes about another month.
+* **Getting back up:** a machine whose score has dropped climbs at the same pace, about 2.7 points per day online, up to 99%.
+* **The first 2 days are free of penalties:** outages in the first 2 days after the machine is registered cost no points, so you can restart it and finish the setup. Time online in those days counts as usual.
+* **Going offline later costs points:** a machine counts as offline after about 15 minutes without a report. That costs 2 to 6 points at once (the higher the score, the more), and the score keeps falling slowly until the machine is back. You get an e-mail each time, also in the first 2 days.
+* Reliability does not change your platform fee or your payouts.
 * Search shows each machine's reliability and a launch-success badge (new machines show **New** or **Limited history**), and renters can sort by reliability.
 * Machines that stay offline or unlisted for more than a day lose their free offers until they're back.
 * If the pod guard is missing on a machine, the machine is unlisted automatically and listed again when the guard is back. Until then, listing it by hand is refused. See [Host Health Checks](health-checks.md#pod-guard).
