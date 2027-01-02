@@ -4,7 +4,7 @@ Run your own program on your GPUs while nobody rents them. The QuickPod agent st
 
 The program can be anything you want to run on your own machine, such as a render job, an AI model or a miner. For mining, see the [Acceptable Use Policy](../legal/acceptable-use.md#6-cryptocurrency-mining): the ban is for renters, and hosts may mine on their own machines while the GPUs are not rented, as long as it does not affect rentals.
 
-This is for **Ubuntu hosts**. Windows hosts and the QuickOS Appliance don't have it. It is off until you set it up.
+This page is for **Ubuntu hosts**. For Windows, see [Idle Programs on Windows](idle-programs-windows.md). The QuickOS Appliance doesn't have it. It is off until you set it up.
 
 ## Set it up
 
