@@ -53,7 +53,7 @@ Do not use QuickPod to harm the security or availability of any system, network 
 
 Renters may not use QuickPod to mine, validate, farm or plot cryptocurrencies or other digital assets, on any machine and with any kind of credit. A pod used for it may be stopped and removed, and the account suspended.
 
-This ban is for renters. Hosts may mine on their own machines while the GPUs are not rented, as long as it does not affect rentals or the platform: the program must leave a GPU before a renter's pod uses it, and must not slow down or disturb renters on the same machine. [Idle Programs](../hosting/idle-programs.md) does this for Ubuntu hosts.
+This ban is for renters. Hosts may mine on their own machines while the GPUs are not rented, as long as it does not affect rentals or the platform: the program must leave a GPU before a renter's pod uses it, and must not slow down or disturb renters on the same machine. Idle Programs does this for [Ubuntu](../hosting/idle-programs.md) and [Windows](../hosting/idle-programs-windows.md) hosts.
 
 ## 7. Sanctions, export controls and countries we do not serve
 
